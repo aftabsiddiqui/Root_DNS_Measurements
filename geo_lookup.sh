@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Root server data - properly formatted
+# Root server data - properly formatted "Name IPv4 IPv6"
 root_servers=(
     "A 198.41.0.4 2001:503:ba3e::2:30"
     "B 170.247.170.2 2801:1b8:10::b"
@@ -36,7 +36,7 @@ query_server() {
     fi
 }
 
-# Print header
+# Print header [ASCII Table] (still slightly off, need FIX)
 printf "%-2s | %-15s | %-28s | %-25s | %-20s\n" "SRV" "IPv4" "IPv4 Result" "IPv6" "IPv6 Result"
 printf "%-2s-+-%-15s-+-%-28s-+-%-25s-+-%-20s\n" "---" "----------------" "---------------------------" "-------------------------" "--------------------"
 
